@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" role="img" aria-label="Территория комфорта">
+  <rect x="1" y="1" width="54" height="54" rx="27" fill="#1E3A2A"/>
+  <path d="M12 29 28 15l16 14" fill="none" stroke="#F7F2E7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 27v14h24V27" fill="none" stroke="#F7F2E7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 41V31h8v10" fill="none" stroke="#C46A45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

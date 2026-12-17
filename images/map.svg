@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Схема расположения офиса на Невском проспекте, 100">
+  <rect width="900" height="520" fill="#E9E1D1"/>
+  <g fill="none" stroke="#CEC1AA" stroke-width="3">
+    <path d="M0 90h900M0 198h900M0 330h900M0 438h900"/>
+    <path d="M92 0v520M258 0v520M418 0v520M594 0v520M760 0v520"/>
+  </g>
+  <g fill="#D8C8AE" stroke="#1E3A2A" stroke-width="1" opacity=".9">
+    <rect x="30" y="24" width="48" height="48"/><rect x="118" y="24" width="110" height="47"/>
+    <rect x="288" y="25" width="92" height="45"/><rect x="464" y="25" width="94" height="45"/>
+    <rect x="638" y="28" width="95" height="38"/><rect x="802" y="24" width="68" height="49"/>
+    <rect x="30" y="119" width="52" height="59"/><rect x="113" y="115" width="114" height="65"/>
+    <rect x="290" y="120" width="90" height="56"/><rect x="470" y="118" width="88" height="60"/>
+    <rect x="638" y="116" width="95" height="55"/><rect x="800" y="119" width="72" height="55"/>
+    <rect x="29" y="226" width="48" height="78"/><rect x="115" y="228" width="115" height="74"/>
+    <rect x="294" y="226" width="82" height="72"/><rect x="474" y="228" width="84" height="70"/>
+    <rect x="641" y="226" width="90" height="74"/><rect x="798" y="226" width="75" height="72"/>
+  </g>
+  <path d="M0 408c170-43 286-45 438-12s297 32 462-19v143H0z" fill="#B6C7AD" opacity=".6"/>
+  <g fill="#1E3A2A" font-family="Arial, sans-serif" font-size="20" letter-spacing="2">
+    <text x="34" y="420" transform="rotate(-5 34 420)">НЕВСКИЙ ПРОСПЕКТ</text>
+  </g>
+  <g fill="#6D776F" font-family="Arial, sans-serif" font-size="16">
+    <text x="652" y="198">Московский вокзал</text>
+    <text x="627" y="62">Площадь Восстания</text>
+  </g>
+  <g fill="#BF6A43">
+    <circle cx="604" cy="244" r="21"/>
+    <circle cx="604" cy="244" r="55" fill="none" stroke="#BF6A43" stroke-opacity=".38" stroke-width="2"/>
+  </g>
+  <g fill="#F6F1E7" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">
+    <text x="604" y="252">ТК</text>
+  </g>
+  <g fill="#F6F1E7">
+    <rect x="604" y="252" width="1" height="38"/>
+  </g>
+  <g fill="#1E3A2A">
+    <rect x="635" y="264" width="210" height="58" rx="3"/>
+  </g>
+  <g fill="#F6F1E7" font-family="Arial, sans-serif" font-size="15">
+    <text x="650" y="286">Невский пр., 100</text>
+    <text x="650" y="306">офис 305</text>
+  </g>
+</svg>

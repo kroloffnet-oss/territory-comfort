@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Дизайн-проект: план первого этажа">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1E3A2A" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#EDE5D5"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <g fill="none" stroke="#1E3A2A" stroke-width="4">
+    <rect x="78" y="62" width="644" height="444" fill="#F8F3E8"/>
+    <path d="M356 62v180M356 242h366M356 346h366M508 242v104M356 430v76M78 380h278M510 430h212"/>
+  </g>
+  <g fill="#E2D5BD" stroke="#1E3A2A" stroke-width="2">
+    <rect x="110" y="95" width="182" height="80" rx="5" fill="#D9CDB7"/>
+    <rect x="400" y="86" width="220" height="54" rx="5" fill="#D6D5BC"/>
+    <rect x="390" y="270" width="118" height="48" rx="5" fill="#E0C9B7"/>
+    <rect x="618" y="444" width="140" height="84" rx="5" fill="#D5C8AF"/>
+    <rect x="130" y="450" width="180" height="84" rx="5" fill="#C9D3BE"/>
+  </g>
+  <g fill="#C46A45">
+    <rect x="78" y="441" width="644" height="65" opacity=".85"/>
+  </g>
+  <g fill="none" stroke="#F8F3E8" stroke-width="3">
+    <path d="M78 454c130 28 245-25 350 0s185 28 294 2"/>
+  </g>
+  <g fill="#1E3A2A" font-family="Georgia, serif" font-size="27" font-weight="600">
+    <text x="126" y="145">ГОСТИНАЯ</text>
+    <text x="430" y="122">КУХНЯ</text>
+    <text x="410" y="302">СПАЛЬНЯ</text>
+    <text x="650" y="493" text-anchor="middle">ТЕРРАСА</text>
+    <text x="170" y="500">САД</text>
+  </g>
+  <g fill="#1E3A2A" font-family="Arial, sans-serif" font-size="17" letter-spacing="3">
+    <text x="78" y="545">ПЛАН ПЕРВОГО ЭТАЖА</text>
+    <text x="722" y="545" text-anchor="end">210 М²</text>
+  </g>
+  <g fill="none" stroke="#1E3A2A" stroke-width="2" opacity=".6">
+    <circle cx="365" cy="347" r="23"/>
+    <path d="M365 347v-19m0 19 17 9m-17-9-17 9"/>
+    <path d="M366 355c0-31 13-51 35-60"/>
+  </g>
+</svg>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор стоимости — Территория комфорта</title>
+  <meta name="description" content="Онлайн-калькулятор ориентировочной стоимости дома, ремонта или дизайн-проекта. Расчёт по площади, уровню отделки и опциям.">
+  
+  <meta name="theme-color" content="#1E3A2A">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор стоимости — Территория комфорта">
+  <meta property="og:description" content="Онлайн-калькулятор ориентировочной стоимости дома, ремонта или дизайн-проекта. Расчёт по площади, уровню отделки и опциям.">
+  <meta property="og:image" content="https://kroloffnet-oss.github.io/territory-comfort/images/og-cover.jpg">
+  <meta property="og:url" content="https://kroloffnet-oss.github.io/territory-comfort/calculator.html">
+  <link rel="canonical" href="https://kroloffnet-oss.github.io/territory-comfort/calculator.html">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" href="fonts/CormorantGaramond-Cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<div class="topbar">
+  <div class="container topbar__inner">
+    <span>Санкт-Петербург и Ленинградская область</span>
+    <div class="topbar__contacts">
+      <a href="tel:+78122345678">+7 (812) 234-56-78</a>
+      <span>Ежедневно 9:00–20:00</span>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Территория комфорта — на главную"><img class="brand__mark" src="images/logo-mark.svg" alt=""><span class="brand__text"><span class="brand__name">Территория комфорта</span><span class="brand__tag">строительство и интерьеры</span></span></a>
+    <nav class="site-nav" aria-label="Основная навигация"><a href="services.html">Услуги</a><a href="projects.html">Проекты</a><a href="calculator.html" aria-current="page">Калькулятор</a><a href="account.html">Личный кабинет</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a></nav>
+    <div class="header-actions">
+      <a class="btn" href="contacts.html">Обсудить проект</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-panel" aria-expanded="false" aria-label="Открыть меню">
+        <svg width="19" height="15" viewBox="0 0 19 15" fill="none" aria-hidden="true"><path d="M1 1.5h17M1 7.5h17M1 13.5h17" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-panel" id="nav-panel" hidden>
+  <div class="nav-panel__head">
+    <a class="brand" href="index.html" aria-label="Территория комфорта — на главную"><img class="brand__mark" src="images/logo-mark.svg" alt=""><span class="brand__text"><span class="brand__name">Территория комфорта</span><span class="brand__tag">строительство и интерьеры</span></span></a>
+    <button class="nav-panel__close" id="menu-close" type="button" aria-label="Закрыть меню">
+      <svg width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true"><path d="m1 1 15 15M16 1 1 16" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </div>
+  <nav class="nav-panel__nav" aria-label="Мобильная навигация"><a href="services.html">Услуги</a><a href="projects.html">Проекты</a><a href="calculator.html" aria-current="page">Калькулятор</a><a href="account.html">Личный кабинет</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a></nav>
+  <div class="nav-panel__contacts">
+    <a href="tel:+78122345678">+7 (812) 234-56-78</a>
+    <a href="mailto:info@territory-comfort.ru">info@territory-comfort.ru</a>
+    <span>Санкт-Петербург, Невский пр., 100, офис 305</span>
+    <span>Ежедневно 9:00–20:00</span>
+  </div>
+  <a class="btn btn--light nav-panel__cta" href="contacts.html">Обсудить проект</a>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero__inner">
+      <div>
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a><span>/</span><span aria-current="page">Калькулятор</span>
+        </nav>
+        <h1>Калькулятор стоимости</h1>
+      </div>
+      <p class="page-hero__lead">Ориентир по бюджету и срокам за пару минут. Точная смета появится после выезда на объект и обсуждения деталей.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="calculator-layout">
+      <form class="calculator-panel" id="calculator-form" novalidate>
+        <h2>Соберите смету</h2>
+        <p class="calculator-panel__note">Расчёт демонстрационный: цены и сроки ориентировочные и не являются публичной офертой.</p>
+
+        <fieldset class="calculator-group">
+          <legend class="field-label">Тип проекта</legend>
+          <div class="segment-grid">
+            <label class="segment"><input type="radio" name="calc-type" value="house" checked><span>Строительство дома</span></label>
+            <label class="segment"><input type="radio" name="calc-type" value="repair"><span>Ремонт и отделка</span></label>
+            <label class="segment"><input type="radio" name="calc-type" value="design"><span>Дизайн-проект</span></label>
+          </div>
+        </fieldset>
+
+        <div class="calculator-group">
+          <label for="calc-area">Площадь</label>
+          <div class="range-row">
+            <input type="range" id="calc-area" min="20" max="500" step="1" value="120">
+            <input type="number" id="calc-area-number" min="20" max="500" step="1" value="120" aria-label="Площадь в квадратных метрах">
+          </div>
+          <p class="calculator-group__hint">Текущая площадь: <output id="calc-area-output" for="calc-area calc-area-number">120 м²</output></p>
+        </div>
+
+        <fieldset class="calculator-group">
+          <legend class="field-label">Уровень исполнения</legend>
+          <div class="segment-grid">
+            <label class="segment"><input type="radio" name="calc-finish" value="base"><span>Базовая</span></label>
+            <label class="segment"><input type="radio" name="calc-finish" value="comfort" checked><span>Комфорт</span></label>
+            <label class="segment"><input type="radio" name="calc-finish" value="premium"><span>Премиум</span></label>
+          </div>
+        </fieldset>
+
+        <div class="calculator-group">
+          <span class="field-label">Дополнительные опции</span>
+          <div class="field field--check"><input type="checkbox" id="calc-option-project" name="calc-option" value="project"><label for="calc-option-project">Проект и инженерия <span class="field-note">(+8%)</span></label></div>
+          <div class="field field--check"><input type="checkbox" id="calc-option-supervision" name="calc-option" value="supervision"><label for="calc-option-supervision">Авторский надзор <span class="field-note">(+4%)</span></label></div>
+          <div class="field field--check"><input type="checkbox" id="calc-option-landscape" name="calc-option" value="landscape"><label for="calc-option-landscape">Благоустройство <span class="field-note">(+12%)</span></label></div>
+        </div>
+      </form>
+
+      <aside class="calc-result" id="calc-result" aria-live="polite">
+        <p class="eyebrow">Ориентир</p>
+        <h2>Ваша смета</h2>
+        <div class="calc-result__price">
+          <small>Стоимость</small>
+          <strong id="calc-price">—</strong>
+          <span id="calc-price-second">—</span>
+        </div>
+        <div class="calc-result__rows">
+          <div class="calc-result__row"><span>Объём</span><span id="calc-area-caption">—</span></div>
+          <div class="calc-result__row"><span>Срок</span><span id="calc-term">—</span></div>
+          <div class="calc-result__row"><span>Базовые работы</span><span id="calc-base">—</span></div>
+          <div class="calc-result__row"><span>Надбавка за отделку</span><span id="calc-finish-amount">—</span></div>
+          <div class="calc-result__row"><span>Дополнительные опции</span><span id="calc-options-amount">—</span></div>
+          <div class="calc-result__row"><span>Итого по расчёту</span><span id="calc-total">—</span></div>
+        </div>
+        <p class="calc-result__note">Диапазон учитывает возможную разницу цен материалов и объёмов работ. Точная смета фиксируется в договоре.</p>
+        <div class="calc-result__actions">
+          <button class="btn btn--light" id="calc-request-toggle" type="button">Получить точную смету <span class="btn__arrow" aria-hidden="true">→</span></button>
+        </div>
+      </aside>
+    </div>
+
+    <section class="request-card" id="calc-request" hidden aria-labelledby="calc-request-title">
+      <h3 id="calc-request-title">Получить точную смету</h3>
+      <p class="request-card__lead">Оставьте контакты — менеджер уточнит детали, проверит расчёт и предложит удобное время для выезда.</p>
+      <form id="calc-request-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="calc-name">Имя</label>
+            <input id="calc-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" data-rule="required" data-minlength="2">
+            <span class="field__error"></span>
+          </div>
+          <div class="field">
+            <label for="calc-phone">Телефон</label>
+            <input id="calc-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" data-rule="required phone">
+            <span class="field__error"></span>
+          </div>
+          <div class="field">
+            <label for="calc-email">Электронная почта</label>
+            <input id="calc-email" name="email" type="email" autocomplete="email" placeholder="name@mail.ru" data-rule="email">
+            <span class="field__error"></span>
+          </div>
+          <div class="field field--check field--full">
+            <input type="checkbox" id="calc-consent" data-rule="required">
+            <label for="calc-consent">Согласен на обработку персональных данных в соответствии с <a href="privacy.html">политикой конфиденциальности</a>.</label>
+            <span class="field__error"></span>
+          </div>
+        </div>
+        <button class="btn" type="submit">Отправить заявку <span class="btn__arrow" aria-hidden="true">→</span></button>
+        <p class="form-note">Демо-режим: заявка не отправляется на сервер и не оплачивается. Расчёт сохраняется только в интерфейсе.</p>
+      </form>
+      <div class="form-success" id="calc-request-success" hidden role="status">
+        <strong>Заявка принята</strong>
+        <p id="calc-request-success-text"></p>
+      </div>
+    </section>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="index.html" aria-label="Территория комфорта — на главную"><img class="brand__mark" src="images/logo-mark.svg" alt=""><span class="brand__text"><span class="brand__name">Территория комфорта</span><span class="brand__tag">строительство и интерьеры</span></span></a>
+      <p>Строим дома, делаем ремонт и проектируем интерьеры в Санкт-Петербурге и Ленинградской области.</p>
+    </div>
+    <div class="footer__col">
+      <h2>Разделы</h2>
+      <a href="services.html">Услуги</a>
+      <a href="projects.html">Проекты</a>
+      <a href="calculator.html">Калькулятор</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="about.html">О компании</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div class="footer__col">
+      <h2>Услуги</h2>
+      <a href="services.html#house">Строительство домов</a><a href="services.html#repair">Ремонт и отделка</a><a href="services.html#design">Дизайн и проектирование</a><a href="services.html#landscape">Благоустройство</a>
+      <a href="journal.html">Журнал</a>
+    </div>
+    <div class="footer__col">
+      <h2>Контакты</h2>
+      <a class="footer__phone" href="tel:+78122345678">+7 (812) 234-56-78</a>
+      <a href="mailto:info@territory-comfort.ru">info@territory-comfort.ru</a>
+      <p>Невский пр., 100, офис 305<br>Санкт-Петербург</p>
+      <p>Ежедневно 9:00–20:00</p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© 2026 Территория комфорта</span>
+    <span><a href="privacy.html">Политика конфиденциальности</a> · <a href="sitemap.html">Карта сайта</a></span>
+    <span class="footer__note">Учебный проект. Цены, сроки и отзывы — демонстрационные.</span>
+  </div>
+</footer>
+
+<script src="js/ui.js" defer></script><script src="js/forms.js" defer></script><script src="js/calculator.js" defer></script>
+</body>
+</html>

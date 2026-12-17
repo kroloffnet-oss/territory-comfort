@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Благоустройство участка: план с домом, дорожками, газоном и садом">
+  <defs>
+    <pattern id="lawn" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M2 12c2-5 5-6 7-2M9 4c2-2 4-1 5 1" fill="none" stroke="#6C8A5E" stroke-width="1.2" opacity=".55"/>
+    </pattern>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8BDA0"/>
+      <stop offset="1" stop-color="#C9A787"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#DCD5C4"/>
+  <rect x="42" y="42" width="716" height="516" rx="4" fill="#D9E0CC"/>
+  <rect x="42" y="42" width="716" height="516" rx="4" fill="url(#lawn)"/>
+  <g fill="#B4CBA7" stroke="#50704E" stroke-width="3">
+    <ellipse cx="185" cy="170" rx="86" ry="52"/>
+    <ellipse cx="320" cy="140" rx="50" ry="33"/>
+    <ellipse cx="585" cy="405" rx="105" ry="65"/>
+    <ellipse cx="150" cy="420" rx="80" ry="62"/>
+    <ellipse cx="470" cy="310" rx="60" ry="35"/>
+  </g>
+  <g fill="#F1EADF" stroke="#1E3A2A" stroke-width="3">
+    <rect x="308" y="186" width="186" height="132" rx="4"/>
+    <rect x="328" y="206" width="68" height="50" rx="3" fill="#D9CDB7"/>
+    <rect x="410" y="206" width="64" height="50" rx="3" fill="#D9CDB7"/>
+    <rect x="491" y="186" width="74" height="132" fill="#C7B59A"/>
+  </g>
+  <g fill="none" stroke="#F4ECDD" stroke-width="12" stroke-linecap="round">
+    <path d="M275 345c-95 43-145 102-328 163"/>
+    <path d="M503 355c92 13 140 37 175 94"/>
+    <path d="M235 423c-36 38-62 70-102 109"/>
+    <path d="M457 489c35 16 54 37 71 69"/>
+  </g>
+  <g fill="#C46A45" opacity=".92">
+    <circle cx="95" cy="100" r="20"/><circle cx="112" cy="128" r="12"/>
+    <circle cx="690" cy="110" r="23"/><circle cx="670" cy="142" r="13"/>
+    <circle cx="310" cy="494" r="17"/><circle cx="338" cy="512" r="11"/>
+  </g>
+  <g fill="#1E3A2A" font-family="Georgia, serif" font-size="27" font-weight="600">
+    <text x="405" y="286" text-anchor="middle">ДОМ</text>
+  </g>
+  <g fill="#1E3A2A" font-family="Arial, sans-serif" font-size="17" letter-spacing="3">
+    <text x="60" y="525">БЛАГОУСТРОЙСТВО  /  18 СОТОК</text>
+    <text x="735" y="60" text-anchor="end">РЕПИНО</text>
+  </g>
+</svg>

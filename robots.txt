@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kroloffnet-oss.github.io/territory-comfort/sitemap.xml
